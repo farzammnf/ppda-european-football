@@ -1,0 +1,11 @@
+league,compared_with,difference,low,high,p,p_holm
+La Liga,Serie A,-1.175,-1.969,-0.381,0.004,0.028
+La Liga,Bundesliga,-1.239,-2.059,-0.419,0.003,0.026
+Serie A,Bundesliga,-0.064,-0.873,0.746,0.877,1.0
+La Liga,Ligue 1,-1.664,-2.464,-0.864,0.0,0.001
+Serie A,Ligue 1,-0.489,-1.278,0.3,0.223,1.0
+Bundesliga,Ligue 1,-0.425,-1.241,0.39,0.305,1.0
+La Liga,Premier League,-1.578,-2.37,-0.785,0.0,0.001
+Serie A,Premier League,-0.403,-1.185,0.379,0.31,1.0
+Bundesliga,Premier League,-0.339,-1.147,0.469,0.409,1.0
+Ligue 1,Premier League,0.086,-0.702,0.874,0.829,1.0

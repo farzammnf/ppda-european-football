@@ -1,0 +1,10 @@
+model,between_estimate,between_low,between_high,between_p,within_estimate,within_low,within_high,within_p
+all team-seasons: PPDA,-0.1582,-0.1886,-0.1277,0.0,-0.0493,-0.062,-0.0365,0.0
+48 clubs with ten seasons: PPDA,-0.1868,-0.2549,-0.1187,0.0,-0.0386,-0.0571,-0.0201,0.0
+without 2015-16: PPDA,-0.1546,-0.1854,-0.1238,0.0,-0.0456,-0.0588,-0.0324,0.0
+without Ligue 1 2019-20: PPDA,-0.1582,-0.1885,-0.1278,0.0,-0.0483,-0.0611,-0.0354,0.0
+without Ligue 1 2020-21: PPDA,-0.1578,-0.1886,-0.1271,0.0,-0.0502,-0.0632,-0.0372,0.0
+"48 clubs with ten seasons: PPDA, with possession",0.046,-0.031,0.123,0.2341,0.0013,-0.0202,0.0229,0.9043
+"48 clubs with ten seasons: high recoveries, with possession",0.0974,0.043,0.1517,0.0008,0.0328,0.0132,0.0524,0.0011
+"without 2015-16: PPDA, with possession",-0.0118,-0.0449,0.0212,0.4812,-0.0095,-0.0253,0.0063,0.2392
+"without 2015-16: high recoveries, with possession",0.0675,0.0387,0.0962,0.0,0.0319,0.0165,0.0472,0.0001

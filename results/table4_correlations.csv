@@ -1,0 +1,13 @@
+,,ppda,xg,goals_for,ppm,goals_against,shots_against
+between clubs,ppda,1.0,-0.684,-0.642,-0.636,0.575,0.621
+between clubs,xg,-0.684,1.0,0.961,0.912,-0.738,-0.699
+between clubs,goals_for,-0.642,0.961,1.0,0.933,-0.728,-0.672
+between clubs,ppm,-0.636,0.912,0.933,1.0,-0.893,-0.779
+between clubs,goals_against,0.575,-0.738,-0.728,-0.893,1.0,0.81
+between clubs,shots_against,0.621,-0.699,-0.672,-0.779,0.81,1.0
+within clubs,ppda,1.0,-0.357,-0.225,-0.266,0.223,0.356
+within clubs,xg,-0.357,1.0,0.687,0.548,-0.284,-0.344
+within clubs,goals_for,-0.225,0.687,1.0,0.731,-0.286,-0.262
+within clubs,ppm,-0.266,0.548,0.731,1.0,-0.729,-0.426
+within clubs,goals_against,0.223,-0.284,-0.286,-0.729,1.0,0.489
+within clubs,shots_against,0.356,-0.344,-0.262,-0.426,0.489,1.0
