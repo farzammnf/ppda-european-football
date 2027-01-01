@@ -30,9 +30,8 @@ The notebooks expect one row per club and season, with averages per match, in th
 
 ## Notes
 
-- The values in the data file are rounded to two decimals, so the last digit of some results can differ from the article.
+- The values in the data file are rounded to two decimals, so some results differ slightly from the article in the last digits.
 - Wins are not in the data file, so the results for wins in Tables 3 and 5 are not reproduced.
-- In Table 6, the data file has 68 team-seasons in 4-1-4-1 and 30 in 5-3-2 (67 and 31 in the article), so the estimates of the formations differ slightly.
 - The confidence intervals of the formation means in Table 6 come from bootstrap samples, so they differ slightly from the article.
 
 ## Author
